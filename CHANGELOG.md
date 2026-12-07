@@ -1,3 +1,9 @@
+4.14.0 (2026-12-07)
+-------------------
+
+*Changes*
+- Upgrade filelock to address the 30 Veracode SCA findings in WP-37396.
+
 4.12.0 (2026-11-09)
 -------------------
 
