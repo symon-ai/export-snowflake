@@ -404,16 +404,12 @@ class DbSync:
 
                     qid = cur.sfqid
 
-                    # rowcount is -1 when the row count is unknown; connector 5.x may return None instead
-                    rowcount = cur.rowcount if cur.rowcount is not None else -1
-
                     # Raise exception if returned rows greater than max allowed records
-                    if 0 < max_records < rowcount:
+                    if 0 < max_records < cur.rowcount:
                         raise TooManyRecordsException(
                             f"Query returned too many records. This query can return max {max_records} records")
 
-                    if rowcount != 0:
-                        result = cur.fetchall()
+                    result = cur.fetchall()
 
         return result
 
