@@ -358,9 +358,7 @@ class DbSync:
         except snowflake.connector.errors.DatabaseError as e:
             if 'Incorrect username or password was specified' in str(e):
                 raise SymonException("The username or password provided is incorrect. Please check and try again.", "snowflake.clientError")
-            raise
-        except snowflake.connector.errors.ForbiddenError as e:
-            if 'Failed to connect to DB. Verify the account name is correct' in str(e):
+            if 'Verify the account name is correct' in str(e):
                 raise SymonException("Sorry, we couldn't connect to the database. Please check the Snowflake URL and try again.", "snowflake.clientError")
             raise
 
