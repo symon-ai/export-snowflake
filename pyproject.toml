@@ -31,7 +31,7 @@ joblib = "^1.5.3"
 urllib3 = "^2.7.0"
 pyjwt = "^2.15.0"
 certifi = "2026.10.23"
-filelock = "^4.2.1"
+filelock = "^4.3.0"
 
 [tool.poetry.scripts]
 export-snowflake = "export_snowflake:main"

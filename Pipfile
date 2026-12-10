@@ -13,7 +13,7 @@ cffi = {version = "==2.0.0", markers = "python_version >= \"3.13\" and python_fu
 charset-normalizer = {version = "==3.4.7", markers = "python_version >= \"3.13\" and python_full_version < \"4.0.0\""}
 ciso8601 = {version = "==2.3.3", markers = "python_full_version >= \"3.13.0\" and python_full_version < \"4.0.0\""}
 cryptography = {version = "==49.0.0", markers = "python_full_version >= \"3.13.0\" and python_full_version < \"4.0.0\""}
-filelock = {version = "==4.2.10", markers = "python_version >= \"3.13\" and python_full_version < \"4.0.0\""}
+filelock = {version = "==4.3.3", markers = "python_version >= \"3.13\" and python_full_version < \"4.0.0\""}
 idna = {version = "==3.18", markers = "python_version >= \"3.13\" and python_full_version < \"4.0.0\""}
 inflection = {version = "==0.5.1", markers = "python_version >= \"3.13\" and python_full_version < \"4.0.0\""}
 jmespath = {version = "==1.1.0", markers = "python_version >= \"3.13\" and python_full_version < \"4.0.0\""}
